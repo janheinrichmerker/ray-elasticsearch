@@ -19,7 +19,7 @@ jobs:
       - name: "📥 Check-out"
         uses: actions/checkout@v7
       - name: "🧰 Install uv and Python"
-        uses: astral-sh/setup-uv@v10.3.3
+        uses: astral-sh/setup-uv@v10.4.0
         with:
           python-version: ${{ matrix.python }}
           cache-dependency-glob: pyproject.toml
@@ -70,7 +70,7 @@ jobs:
       - name: 📥 Check-out
         uses: actions/checkout@v7
       - name: "🧰 Install uv and Python"
-        uses: astral-sh/setup-uv@v10.3.3
+        uses: astral-sh/setup-uv@v10.4.0
         with:
           python-version: ${{ matrix.python }}
           activate-environment: true
@@ -117,7 +117,7 @@ jobs:
       - name: "📥 Check-out"
         uses: actions/checkout@v7
       - name: "🧰 Install uv and Python"
-        uses: astral-sh/setup-uv@v10.3.3
+        uses: astral-sh/setup-uv@v10.4.0
         with:
           python-version: ${{ matrix.python }}
           activate-environment: true
@@ -175,7 +175,7 @@ jobs:
       - name: "📥 Check-out"
         uses: actions/checkout@v7
       - name: "🧰 Install uv and Python"
-        uses: astral-sh/setup-uv@v10.3.3
+        uses: astral-sh/setup-uv@v10.4.0
         with:
           python-version: ${{ matrix.python }}
           activate-environment: true
